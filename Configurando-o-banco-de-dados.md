@@ -22,13 +22,13 @@ Precisaremos agora criar um novo usuário e senha para o sistema:
 
 Torne super usuário:
 
-`alter role vitula superuser createrole createdb replication; 
+`alter role vitula superuser createrole createdb replication;` 
 
 Criaremos os bancos de desenvolvimento, testes e oficial: 
 
-`create database demovitula owner vitula;`
-`create database testvitula owner vitula;`
-`create database vitula owner vitula;`
+`create database demovitula owner vitula;
+create database testvitula owner vitula;
+create database vitula owner vitula;`
 
 Caso desejar alterar algum parâmetro fique a vontade para acessar o arquivo database.yml para altera-lo.
 
