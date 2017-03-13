@@ -1,1 +1,1 @@
-[Inicialmente criaremos o banco de dados](https://github.com/AndreLGava/vitula/wiki/Configurando-o-banco-de-dados)
+[1° - Criaremos o banco de dados](https://github.com/AndreLGava/vitula/wiki/Configurando-o-banco-de-dados)
